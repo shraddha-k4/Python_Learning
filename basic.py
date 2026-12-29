@@ -18,10 +18,14 @@
 # com = 'shraddha'
 # print("which type of variable :",type(com))
 
-var = input('Enter a string:')
-#var = 'Shraddha Khaire'
-print(var)
-print(var[8:])
-print(var[2:8])
-print(var  *4)
+# var = input('Enter a string:')
+# #var = 'Shraddha Khaire'
+# print(var)
+# print(var[8:])
+# print(var[2:8])
+# print(var  *4)
+
+a = "1"
+b = "2"
+print("ADDITION=",float(a)+float(b))
 
