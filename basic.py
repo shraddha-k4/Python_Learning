@@ -25,7 +25,21 @@
 # print(var[2:8])
 # print(var  *4)
 
+
+# Explicit type casting
 a = "1"
 b = "2"
 print("ADDITION=",float(a)+float(b))
+
+# a = "shraddha"
+# b = "krishna"
+# print("ADDITION=",float(a)+float(b))
+# is not valid
+
+# implict type casting
+
+a = 1.9
+b= 5
+print("Addition:",a+b)
+
 
